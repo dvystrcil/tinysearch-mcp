@@ -45,9 +45,9 @@ spec:
         resources:
           requests:
             cpu: 25m
-            memory: 2240Mi
+            memory: 2624Mi
           limits:
-            memory: 2880Mi
+            memory: 3360Mi
         volumeMounts:
         - name: models
           mountPath: /data/models
