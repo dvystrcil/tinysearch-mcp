@@ -5,6 +5,9 @@ metadata:
   namespace: tinysearch
   labels:
     app: tinysearch
+    # homelab bin/mcp-trust-audit.py discovers MCP servers by this label;
+    # "tinysearch" has no "mcp" in its name for the fallback to match.
+    app.kubernetes.io/part-of: homelab-mcp
 spec:
   selector:
     app: tinysearch
