@@ -44,8 +44,8 @@ spec:
         # Off-mode VPA's measured target. See notes in the PR body.
         resources:
           requests:
-            cpu: 25m
-            memory: 2624Mi
+            cpu: 11m
+            memory: 1216Mi
           limits:
             memory: 3360Mi
         volumeMounts:
